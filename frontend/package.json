@@ -11,19 +11,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "axios": "^1.20.0",
-    "gsap": "^3.12.5",
+    "axios": "^1.23.0",
+    "gsap": "^3.15.1",
     "github-markdown-css": "^5.9.0",
-    "marked": "^15.0.12",
-    "pinia": "^2.1.7",
-    "vue": "^3.5.42",
-    "vue-router": "^4.4.5"
+    "marked": "^18.4.5",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@vue/compiler-sfc": "^3.5.42",
-    "@vitejs/plugin-vue": "^5.2.0",
+    "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "~5.9.3",
-    "vite": "^6.4.4",
+    "vite": "^8.4.6",
     "vue-tsc": "^2.1.6"
   },
   "overrides": {
